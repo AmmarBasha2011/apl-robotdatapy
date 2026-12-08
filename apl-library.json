@@ -1,0 +1,20 @@
+{
+  "name": "robotdatapy",
+  "package": "robotdatapy",
+  "version": "1.0.0",
+  "title": "مكتبة robotdatapy — مكتبة robotdatapy للغة APL للغة APL",
+  "description": "مكتبة robotdatapy للغة APL. كلمات عربية للغة APL تلف حزمة robotdatapy.",
+  "entry": "robotdatapy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "robotdatapy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "robotdatapy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-robotdatapy"
+}
